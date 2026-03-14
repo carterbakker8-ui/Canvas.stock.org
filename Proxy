@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>My Game Hub</title>
+<style>
+body {
+  font-family: Arial;
+  background: #111;
+  color: white;
+  text-align: center;
+}
+.game {
+  margin: 20px;
+}
+iframe {
+  width: 800px;
+  height: 500px;
+  border: none;
+}
+</style>
+</head>
+
+<body>
+
+<h1>🎮 My Game Hub</h1>
+
+<div class="game">
+<h2>Tic Tac Toe</h2>
+<iframe src="https://playtictactoe.org/"></iframe>
+</div>
+
+<div class="game">
+<h2>2048</h2>
+<iframe src="https://play2048.co/"></iframe>
+</div>
+
+<div class="game">
+<h2>Snake</h2>
+<iframe src="https://playsnake.org/"></iframe>
+</div>
+
+</body>
+</html>
